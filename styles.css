@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+/* total 7 .box */
+/* row : 4 */
+/* col : 3 */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Slab", serif;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(to right ,rgb(41, 82, 44) ,rgb(152, 177, 7),rgb(121, 30, 24),rgb(36, 60, 77));
+}
+.left{
+    flex-basis: 30%;
+    color: rgb(29, 31, 147);
+}
+.left h1{
+    margin-bottom: 30px;
+    font-size: 60px;
+    text-align: center;
+}
+.left p{
+    font-size: 25px;
+    font-weight: 600;
+    text-shadow: 1px 1px 1px blue;
+}
+.right{
+    flex-basis: 50%;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(4,130px);
+}
+.right .box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ccc;
+    background-size: cover;
+    background-position:top;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: cursive;
+    background-color: #222;
+    background-blend-mode:exclusion;
+    transition: all 1s ease-in-out;
+}
+.right .box:hover{
+    background-blend-mode: lighten;
+    background-position: center ;
+    transform: scale(1.1); 
+}
+.right .row2{
+    grid-row: span 2;
+}
+.right .col2{
+    grid-column: span 2;
+}
